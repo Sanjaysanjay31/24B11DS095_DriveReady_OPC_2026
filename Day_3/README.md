@@ -4,7 +4,7 @@
 **Project:** AI Startup Marketing Agent  
 **Primary Provider:** OpenRouter — NVIDIA Nemotron 3.5 Super VL (Free)  
 **Fallback Provider:** Groq — GPT-OSS 120B  
-**Notebook:** [`Startup_Marketing_Agent.ipynb`](file:///c:/Skills/Agentic_AI_Workshop/Day_3/Startup_Marketing_Agent.ipynb)  
+**Notebook:** [`Marketing_Agent_LangChain.ipynb`](file:///c:/Skills/Agentic_AI_Workshop/Day_3/Marketing_Agent_LangChain.ipynb)  
 
 ---
 
@@ -39,7 +39,7 @@ Day 3 transitions our startup marketing assistant into a structured **LangChain*
 ## 🚀 How to Run
 
 ### In Google Colab
-1. Click the **Open In Colab** badge in [`Startup_Marketing_Agent.ipynb`](file:///c:/Skills/Agentic_AI_Workshop/Day_3/Startup_Marketing_Agent.ipynb).
+1. Click the **Open In Colab** badge in [`Marketing_Agent_LangChain.ipynb`](file:///c:/Skills/Agentic_AI_Workshop/Day_3/Marketing_Agent_LangChain.ipynb).
 2. Set `OPENROUTER_API_KEY` and `GROQ_API_KEY` in **Colab Secrets (key icon)**.
 3. Click `Runtime -> Run all`.
 
@@ -51,5 +51,5 @@ Day 3 transitions our startup marketing assistant into a structured **LangChain*
    ```
 2. Run:
    ```bash
-   jupyter notebook Day_3/Startup_Marketing_Agent.ipynb
+   jupyter notebook Day_3/Marketing_Agent_LangChain.ipynb
    ```

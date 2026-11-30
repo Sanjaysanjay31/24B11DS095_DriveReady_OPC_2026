@@ -5,7 +5,7 @@
 **Primary Provider:** OpenRouter — NVIDIA Nemotron 3.5 Super VL (Free)  
 **Fallback Provider:** Groq — GPT-OSS 120B  
 **Database:** [Google Sheets Campaign Orders](https://docs.google.com/spreadsheets/d/1WryffEEH-N9TpWcwg8pvdaNU0XGzQWqBRS2Lnt0Ro90/edit?usp=sharing)  
-**Notebook:** [`Startup_Marketing_Agent.ipynb`](file:///c:/Skills/Agentic_AI_Workshop/Day_5/Startup_Marketing_Agent.ipynb)  
+**Notebook:** [`Marketing_Agent_Memory_and_RAG.ipynb`](file:///c:/Skills/Agentic_AI_Workshop/Day_5/Marketing_Agent_Memory_and_RAG.ipynb)  
 
 ---
 
@@ -95,11 +95,11 @@ The automated evaluation suite (`tests.csv`) verifies memory, tool execution, an
 ## 🚀 How to Run
 
 ### In Google Colab
-1. Click the **Open In Colab** badge in [`Startup_Marketing_Agent.ipynb`](file:///c:/Skills/Agentic_AI_Workshop/Day_5/Startup_Marketing_Agent.ipynb).
+1. Click the **Open In Colab** badge in [`Marketing_Agent_Memory_and_RAG.ipynb`](file:///c:/Skills/Agentic_AI_Workshop/Day_5/Marketing_Agent_Memory_and_RAG.ipynb).
 2. Add `OPENROUTER_API_KEY` and `GROQ_API_KEY` to **Colab Secrets (key icon)**.
 3. Click `Runtime -> Run all` and approve the Google account authentication prompt.
 
 ### Locally
 ```bash
-jupyter notebook Day_5/Startup_Marketing_Agent.ipynb
+jupyter notebook Day_5/Marketing_Agent_Memory_and_RAG.ipynb
 ```

@@ -4,7 +4,7 @@
 **Project:** AI Startup Marketing Agent  
 **Primary Provider:** OpenRouter — NVIDIA Nemotron 3.5 Super VL (Free)  
 **Fallback Provider:** Groq — GPT-OSS 120B  
-**Notebook:** [`Startup_Marketing_Agent.ipynb`](file:///c:/Skills/Agentic_AI_Workshop/Day_2/Startup_Marketing_Agent.ipynb)  
+**Notebook:** [`Marketing_Prompt_and_Memory.ipynb`](file:///c:/Skills/Agentic_AI_Workshop/Day_2/Marketing_Prompt_and_Memory.ipynb)  
 
 ---
 
@@ -56,7 +56,7 @@ User Message
 ## 🚀 How to Run
 
 ### In Google Colab
-1. Click the **Open In Colab** badge in [`Startup_Marketing_Agent.ipynb`](file:///c:/Skills/Agentic_AI_Workshop/Day_2/Startup_Marketing_Agent.ipynb).
+1. Click the **Open In Colab** badge in [`Marketing_Prompt_and_Memory.ipynb`](file:///c:/Skills/Agentic_AI_Workshop/Day_2/Marketing_Prompt_and_Memory.ipynb).
 2. Add `OPENROUTER_API_KEY` and `GROQ_API_KEY` in **Colab Secrets (key icon)**.
 3. Click `Runtime -> Run all`.
 
@@ -68,5 +68,5 @@ User Message
    ```
 2. Run:
    ```bash
-   jupyter notebook Day_2/Startup_Marketing_Agent.ipynb
+   jupyter notebook Day_2/Marketing_Prompt_and_Memory.ipynb
    ```

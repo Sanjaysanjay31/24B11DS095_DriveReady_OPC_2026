@@ -3,7 +3,9 @@
 
 **Project:** AI Startup Marketing Agent  
 **Primary Provider:** OpenRouter — NVIDIA Nemotron 3.5 Super VL (Free)  
-**Fallback Provider:** Groq — GPT-OSS 120B   
+**Fallback Provider:** Groq — GPT-OSS 120B  
+**Database:** [Google Sheets Campaign Orders](https://docs.google.com/spreadsheets/d/1WryffEEH-N9TpWcwg8pvdaNU0XGzQWqBRS2Lnt0Ro90/edit?usp=sharing)  
+**Notebook:** [`Marketing_Agent_Tools_and_Sheets.ipynb`](file:///c:/Skills/Agentic_AI_Workshop/Day_4/Marketing_Agent_Tools_and_Sheets.ipynb)   
 
 ---
 
