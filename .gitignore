@@ -3,10 +3,16 @@
 .env.*
 !.env.example
 secrets.json
+credentials.json
 *service_account*.json
 *credentials*.json
 google_service_account.json
 campaign_orders.csv
+Day_7/data/
+Day_8/data/
+data/chroma/
+team.log
+*.log
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
